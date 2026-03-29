@@ -1,0 +1,6 @@
+export const MOCK_DEALS = [
+  { id:"d1", dealId:1001, item:"Sony A7III Camera",  amount:850,  state:"Shipped",   seller:"8xMKr4Pq1111111111111111111111111111", buyer:"3fNak2Yw1111111111111111111111111111", created:"Mar 22", timeout:"Apr 1",  mediator:"9zRTp1Lm1111111111111111111111111111" },
+  { id:"d2", dealId:1002, item:"Trek FX3 Bike",      amount:420,  state:"Active",    seller:"2pQRn8Vx1111111111111111111111111111", buyer:"3fNak2Yw1111111111111111111111111111", created:"Mar 23", timeout:"Apr 2",  mediator:null },
+  { id:"d3", dealId:1003, item:"DJI Mini 3 Pro",     amount:560,  state:"Released",  seller:"8xMKr4Pq1111111111111111111111111111", buyer:"3fNak2Yw1111111111111111111111111111", created:"Mar 18", timeout:"Mar 28", mediator:null },
+  { id:"d4", dealId:1004, item:"MacBook Air M2",     amount:1100, state:"Disputed",  seller:"5kLMt7Nz1111111111111111111111111111", buyer:"3fNak2Yw1111111111111111111111111111", created:"Mar 20", timeout:"Mar 30", mediator:"9zRTp1Lm1111111111111111111111111111" },
+];
